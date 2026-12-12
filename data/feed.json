@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:51:34.307Z",
+  "generatedAt": "2026-12-12T09:51:57.580Z",
   "categories": [
     {
       "id": "news",
@@ -34,6 +34,13 @@
   ],
   "sources": [
     {
+      "id": "people-politics",
+      "name": "人民网·时政",
+      "category": "news",
+      "ok": true,
+      "count": 10
+    },
+    {
       "id": "chinanews",
       "name": "中国新闻网",
       "category": "news",
@@ -48,25 +55,18 @@
       "count": 10
     },
     {
-      "id": "qbitai",
-      "name": "量子位",
-      "category": "ai",
-      "ok": true,
-      "count": 10
-    },
-    {
-      "id": "people-politics",
-      "name": "人民网·时政",
-      "category": "news",
-      "ok": true,
-      "count": 10
-    },
-    {
       "id": "xinhua-politics",
       "name": "新华网·时政",
       "category": "news",
       "ok": true,
       "count": 15
+    },
+    {
+      "id": "bili-game-rank",
+      "name": "B站·游戏区排行",
+      "category": "gaming",
+      "ok": true,
+      "count": 12
     },
     {
       "id": "bili-popular",
@@ -76,18 +76,11 @@
       "count": 12
     },
     {
-      "id": "ithome",
-      "name": "IT之家",
-      "category": "video",
+      "id": "qbitai",
+      "name": "量子位",
+      "category": "ai",
       "ok": true,
       "count": 10
-    },
-    {
-      "id": "bili-game-rank",
-      "name": "B站·游戏区排行",
-      "category": "gaming",
-      "ok": true,
-      "count": 12
     },
     {
       "id": "people-travel",
@@ -102,6 +95,13 @@
       "category": "gaming",
       "ok": true,
       "count": 12
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "category": "video",
+      "ok": true,
+      "count": 10
     },
     {
       "id": "pinchain",
@@ -384,7 +384,7 @@
       "title": "《白银之城》角色PV - 灰姑娘：灰烬的童话",
       "url": "https://www.bilibili.com/video/BV11pCEzHEA2",
       "publishedAt": "2026-12-12T02:00:00.000Z",
-      "summary": "UP：白银之城 · 1744551 播放",
+      "summary": "UP：白银之城 · 1751466 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -717,7 +717,7 @@
       "title": "把棉花种到世界第一，就是最好的回答",
       "url": "https://www.bilibili.com/video/BV1rYCnzpE34",
       "publishedAt": "2026-12-11T03:00:00.000Z",
-      "summary": "UP：星球研究所 · 1622508 播放",
+      "summary": "UP：星球研究所 · 1623653 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -825,7 +825,7 @@
       "title": "搞笑小品之当人工智能有意识",
       "url": "https://www.bilibili.com/video/BV1wikUzwET7",
       "publishedAt": "2026-12-07T07:30:00.000Z",
-      "summary": "UP：Cheems大泥鳅 · 756505 播放",
+      "summary": "UP：Cheems大泥鳅 · 758563 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -1005,7 +1005,7 @@
       "title": "《崩坏：星穹铁道》动画短片：「那安息的长夜」",
       "url": "https://www.bilibili.com/video/BV16io9YTEqH",
       "publishedAt": "2025-03-31T04:00:00.000Z",
-      "summary": "UP：崩坏星穹铁道 · 6879315 播放",
+      "summary": "UP：崩坏星穹铁道 · 6879316 播放",
       "source": "B站·游戏区排行",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -1014,7 +1014,7 @@
       "title": "最感动结局《说谎公主与盲眼王子》",
       "url": "https://www.bilibili.com/video/BV1qKZzYsECv",
       "publishedAt": "2025-03-30T11:42:49.000Z",
-      "summary": "UP：谢谢我很喜欢丨 · 7088270 播放",
+      "summary": "UP：谢谢我很喜欢丨 · 7088272 播放",
       "source": "B站·游戏区排行",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
