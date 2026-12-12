@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:51:57.580Z",
+  "generatedAt": "2026-12-12T09:56:58.412Z",
   "categories": [
     {
       "id": "news",
@@ -34,18 +34,18 @@
   ],
   "sources": [
     {
-      "id": "people-politics",
-      "name": "人民网·时政",
-      "category": "news",
-      "ok": true,
-      "count": 10
-    },
-    {
       "id": "chinanews",
       "name": "中国新闻网",
       "category": "news",
       "ok": true,
       "count": 15
+    },
+    {
+      "id": "people-politics",
+      "name": "人民网·时政",
+      "category": "news",
+      "ok": true,
+      "count": 10
     },
     {
       "id": "sspai",
@@ -55,11 +55,11 @@
       "count": 10
     },
     {
-      "id": "xinhua-politics",
-      "name": "新华网·时政",
-      "category": "news",
+      "id": "qbitai",
+      "name": "量子位",
+      "category": "ai",
       "ok": true,
-      "count": 15
+      "count": 10
     },
     {
       "id": "bili-game-rank",
@@ -69,6 +69,13 @@
       "count": 12
     },
     {
+      "id": "xinhua-politics",
+      "name": "新华网·时政",
+      "category": "news",
+      "ok": true,
+      "count": 15
+    },
+    {
       "id": "bili-popular",
       "name": "B站·热门",
       "category": "video",
@@ -76,9 +83,9 @@
       "count": 12
     },
     {
-      "id": "qbitai",
-      "name": "量子位",
-      "category": "ai",
+      "id": "ithome",
+      "name": "IT之家",
+      "category": "video",
       "ok": true,
       "count": 10
     },
@@ -97,13 +104,6 @@
       "count": 12
     },
     {
-      "id": "ithome",
-      "name": "IT之家",
-      "category": "video",
-      "ok": true,
-      "count": 10
-    },
-    {
       "id": "pinchain",
       "name": "品橙旅游",
       "category": "travel",
@@ -119,6 +119,24 @@
     "video": 22
   },
   "items": [
+    {
+      "title": "27.99 万元起：比亚迪方程豹钛 9 开启批量交付，今年下定并锁单额外赠一个月免费闪充权益",
+      "url": "https://www.ithome.com/1/040/989.htm",
+      "publishedAt": "2026-12-12T09:49:25.000Z",
+      "summary": "IT之家 12 月 12 日消息，比亚迪旗下方程豹汽车今日宣布， 钛 9 批量交付正式开启 。 官方同时公布了延期交付补贴：2026 年 12 月 31 日（含）前下定并锁单的用户（限非营运车主），自交车之日起， 额外赠送一个月免费闪充权益 。 据IT之家此前报道，11 月 19",
+      "source": "IT之家",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuaXRob21l"
+    },
+    {
+      "title": "国家电网通报“招考撞题”：已报案，将重新组织电工类招考",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747492.shtml",
+      "publishedAt": "2026-12-12T09:49:08.000Z",
+      "summary": "",
+      "source": "中国新闻网",
+      "category": "news",
+      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
+    },
     {
       "title": "北京：托班老师同台比拼“带娃” 考的都是日常功夫",
       "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747484.shtml",
@@ -264,15 +282,6 @@
       "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
     },
     {
-      "title": "太锡铁路河北段进入铺轨施工阶段",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747468.shtml",
-      "publishedAt": "2026-12-12T09:28:23.000Z",
-      "summary": "中新网石家庄12月12日电 (艾广德 董策 国为民)12月12日，在太锡铁路塞北管理区站外，随着铺轨机组将首对500米长钢轨平稳精准铺设在道床上，太锡铁路河北段正式进入铺轨施工阶段。",
-      "source": "中国新闻网",
-      "category": "news",
-      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
-    },
-    {
       "title": "影石官宣 Insta360 X6 哈利波特联名限定版全景相机，12 月 17 日发布",
       "url": "https://www.ithome.com/1/040/986.htm",
       "publishedAt": "2026-12-12T09:24:45.000Z",
@@ -336,15 +345,6 @@
       "id": "aHR0cHM6Ly93d3cuaXRob21l"
     },
     {
-      "title": "广汽埃安 2027 款 AION i60 激光雷达版上市三个月，累计交付突破 2 万台",
-      "url": "https://www.ithome.com/1/040/974.htm",
-      "publishedAt": "2026-12-12T08:56:04.000Z",
-      "summary": "IT之家 12 月 12 日消息，广汽埃安昨日（11 日）宣布，2027 款 AION i60 激光雷达版上市三个月，累计交付突破 20,684 台。 据IT之家此前报道，9 月 15 日， 广汽埃安旗下 2027 款埃安 i60 上市 ，共推出 6 款车型， 限时焕新价 10.",
-      "source": "IT之家",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuaXRob21l"
-    },
-    {
       "title": "如何看待可穿戴设备给出的健康建议？",
       "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
       "publishedAt": "2026-12-12T07:53:54.000Z",
@@ -366,7 +366,7 @@
       "title": "《崩坏：星穹铁道》无名太空狂想：「流萤•末光」",
       "url": "https://www.bilibili.com/video/BV1DACxzEEy1",
       "publishedAt": "2026-12-12T04:00:00.000Z",
-      "summary": "UP：崩坏星穹铁道 · 1655412 播放",
+      "summary": "UP：崩坏星穹铁道 · 1670912 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -375,7 +375,7 @@
       "title": "【独家】《凡人修仙传之慕兰之战》第28集【总第204集】",
       "url": "https://www.bilibili.com/video/BV1fwCozJEgq",
       "publishedAt": "2026-12-12T03:00:01.000Z",
-      "summary": "UP：哔哩哔哩国创 · 3108372 播放",
+      "summary": "UP：哔哩哔哩国创 · 3127450 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -384,7 +384,7 @@
       "title": "《白银之城》角色PV - 灰姑娘：灰烬的童话",
       "url": "https://www.bilibili.com/video/BV11pCEzHEA2",
       "publishedAt": "2026-12-12T02:00:00.000Z",
-      "summary": "UP：白银之城 · 1751466 播放",
+      "summary": "UP：白银之城 · 1780704 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -465,7 +465,7 @@
       "title": "【纪录片】守护解放西·传承季 第4集 角落的微痕",
       "url": "https://www.bilibili.com/video/BV1g6CWzLEQ3",
       "publishedAt": "2026-12-11T12:00:02.000Z",
-      "summary": "UP：哔哩哔哩纪录片 · 1543568 播放",
+      "summary": "UP：哔哩哔哩纪录片 · 1551156 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -483,7 +483,7 @@
       "title": "我用10000张卡纸，做星月夜",
       "url": "https://www.bilibili.com/video/BV1J8CtzBE6k",
       "publishedAt": "2026-12-11T11:16:39.000Z",
-      "summary": "UP：我叫尼克王尔德 · 1162042 播放",
+      "summary": "UP：我叫尼克王尔德 · 1183016 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -501,7 +501,7 @@
       "title": "你是我带过最差的一届……",
       "url": "https://www.bilibili.com/video/BV1bgCtzHEbA",
       "publishedAt": "2026-12-11T10:55:58.000Z",
-      "summary": "UP：小小潮爱生活 · 966252 播放",
+      "summary": "UP：小小潮爱生活 · 976184 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -582,7 +582,7 @@
       "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
       "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
       "publishedAt": "2026-12-11T09:00:00.000Z",
-      "summary": "UP：土豆味小哲 · 257868 播放",
+      "summary": "UP：土豆味小哲 · 259111 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -645,7 +645,7 @@
       "title": "不是武峰不给面子",
       "url": "https://www.bilibili.com/video/BV1iQCszdEWV",
       "publishedAt": "2026-12-11T08:29:10.000Z",
-      "summary": "UP：二哥他怕痒 · 938693 播放",
+      "summary": "UP：二哥他怕痒 · 947562 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -708,7 +708,7 @@
       "title": "尸潮将至｜《喋血复仇2》首曝PV",
       "url": "https://www.bilibili.com/video/BV16PCiztEJM",
       "publishedAt": "2026-12-11T03:08:18.000Z",
-      "summary": "UP：喋血复仇2 · 4379803 播放",
+      "summary": "UP：喋血复仇2 · 4395142 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -717,7 +717,7 @@
       "title": "把棉花种到世界第一，就是最好的回答",
       "url": "https://www.bilibili.com/video/BV1rYCnzpE34",
       "publishedAt": "2026-12-11T03:00:00.000Z",
-      "summary": "UP：星球研究所 · 1623653 播放",
+      "summary": "UP：星球研究所 · 1628379 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -780,7 +780,7 @@
       "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
       "url": "https://www.bilibili.com/video/BV1EVC7zzEFw",
       "publishedAt": "2026-12-10T09:04:25.000Z",
-      "summary": "UP：疯狂AI阁 · 7364093 播放",
+      "summary": "UP：疯狂AI阁 · 7383545 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -825,7 +825,7 @@
       "title": "搞笑小品之当人工智能有意识",
       "url": "https://www.bilibili.com/video/BV1wikUzwET7",
       "publishedAt": "2026-12-07T07:30:00.000Z",
-      "summary": "UP：Cheems大泥鳅 · 758563 播放",
+      "summary": "UP：Cheems大泥鳅 · 766304 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -924,7 +924,7 @@
       "title": "海龟汤（2）",
       "url": "https://www.bilibili.com/video/BV1H5Z4YhEsn",
       "publishedAt": "2025-04-02T04:00:00.000Z",
-      "summary": "UP：高斯Goh · 11771648 播放",
+      "summary": "UP：高斯Goh · 11771663 播放",
       "source": "B站·游戏区排行",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -942,7 +942,7 @@
       "title": "《鸣潮》0.1版本PV | 缩拉里斯",
       "url": "https://www.bilibili.com/video/BV1JcZtYFEDq",
       "publishedAt": "2025-04-01T03:07:13.000Z",
-      "summary": "UP：鸣潮 · 3618139 播放",
+      "summary": "UP：鸣潮 · 3618141 播放",
       "source": "B站·游戏区排行",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -951,7 +951,7 @@
       "title": "《绝区零》星徽骑士EP丨拂晓之空 闪耀之誓",
       "url": "https://www.bilibili.com/video/BV1HTZpYSExJ",
       "publishedAt": "2025-04-01T02:00:00.000Z",
-      "summary": "UP：绝区零 · 2306576 播放",
+      "summary": "UP：绝区零 · 2306577 播放",
       "source": "B站·游戏区排行",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -978,7 +978,7 @@
       "title": "发个旧视频证明还在永久免费",
       "url": "https://www.bilibili.com/video/BV19AZWY3EHr",
       "publishedAt": "2025-03-31T19:07:11.000Z",
-      "summary": "UP：慕讯公益 · 1667741 播放",
+      "summary": "UP：慕讯公益 · 1667742 播放",
       "source": "B站·游戏区排行",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -996,7 +996,7 @@
       "title": "《王 牌 空 姐》",
       "url": "https://www.bilibili.com/video/BV1GEZEYdEwn",
       "publishedAt": "2025-03-31T10:00:00.000Z",
-      "summary": "UP：老番茄 · 4248533 播放",
+      "summary": "UP：老番茄 · 4248544 播放",
       "source": "B站·游戏区排行",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -1005,7 +1005,7 @@
       "title": "《崩坏：星穹铁道》动画短片：「那安息的长夜」",
       "url": "https://www.bilibili.com/video/BV16io9YTEqH",
       "publishedAt": "2025-03-31T04:00:00.000Z",
-      "summary": "UP：崩坏星穹铁道 · 6879316 播放",
+      "summary": "UP：崩坏星穹铁道 · 6879319 播放",
       "source": "B站·游戏区排行",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -1014,7 +1014,7 @@
       "title": "最感动结局《说谎公主与盲眼王子》",
       "url": "https://www.bilibili.com/video/BV1qKZzYsECv",
       "publishedAt": "2025-03-30T11:42:49.000Z",
-      "summary": "UP：谢谢我很喜欢丨 · 7088272 播放",
+      "summary": "UP：谢谢我很喜欢丨 · 7088277 播放",
       "source": "B站·游戏区排行",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -1023,7 +1023,7 @@
       "title": "我的世界克苏鲁全集：一口气看完",
       "url": "https://www.bilibili.com/video/BV1GyZYYNErW",
       "publishedAt": "2025-03-29T23:05:15.000Z",
-      "summary": "UP：这名玩家 · 25888838 播放",
+      "summary": "UP：这名玩家 · 25888872 播放",
       "source": "B站·游戏区排行",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
