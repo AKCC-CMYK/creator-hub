@@ -43,9 +43,14 @@ node scripts/collect.mjs
 
 ## 部署到公网静态托管
 
-### Cloudflare Pages（已部署）
+### GitHub Pages（已部署，自动更新）
 
-本项目已在 Cloudflare Pages 上线：
+- 仓库：https://github.com/AKCC-CMYK/creator-hub
+- 站点：**https://akcc-cmyk.github.io/creator-hub/**
+- 部署方式：从 `main` 分支根目录发布
+- 自动更新：`.github/workflows/collect.yml` 每天抓取 4 次并提交 `data/feed.json`，Pages 随提交自动重建；也可在 Actions → 聚合内容 → Run workflow 手动触发
+
+### Cloudflare Pages（已部署，备用）
 
 - 生产地址：https://creator-hub-ell.pages.dev
 - 项目名：`creator-hub`
@@ -54,9 +59,7 @@ node scripts/collect.mjs
 
 ```bash
 node scripts/collect.mjs
-# 只打包静态资源
 mkdir dist && cp index.html manifest.webmanifest sw.js dist/ && cp -r assets data dist/
-# 发布（需先 wrangler login 一次）
 npx wrangler pages deploy dist --project-name creator-hub --branch main
 ```
 
@@ -79,12 +82,6 @@ npx wrangler pages deploy dist --project-name creator-hub --branch main
 ### Netlify / Vercel
 
 同理，把 `dist` 目录作为发布目录即可；构建命令 `node scripts/collect.mjs`。
-
-### GitHub Pages
-
-1. 仓库 Settings → Pages → Source 选 **GitHub Actions**；
-2. 加一个 Pages 部署工作流（或用 `actions/upload-pages-artifact` + `actions/deploy-pages`）；
-3. `.github/workflows/collect.yml` 已配好每天 4 次抓取并提交 `data/feed.json`。
 
 ## 每日自动更新
 
