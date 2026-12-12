@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:56:58.412Z",
+  "generatedAt": "2026-12-12T09:57:16.000Z",
   "categories": [
     {
       "id": "news",
@@ -34,18 +34,18 @@
   ],
   "sources": [
     {
-      "id": "chinanews",
-      "name": "中国新闻网",
-      "category": "news",
-      "ok": true,
-      "count": 15
-    },
-    {
       "id": "people-politics",
       "name": "人民网·时政",
       "category": "news",
       "ok": true,
       "count": 10
+    },
+    {
+      "id": "chinanews",
+      "name": "中国新闻网",
+      "category": "news",
+      "ok": true,
+      "count": 15
     },
     {
       "id": "sspai",
@@ -62,25 +62,11 @@
       "count": 10
     },
     {
-      "id": "bili-game-rank",
-      "name": "B站·游戏区排行",
-      "category": "gaming",
-      "ok": true,
-      "count": 12
-    },
-    {
       "id": "xinhua-politics",
       "name": "新华网·时政",
       "category": "news",
       "ok": true,
       "count": 15
-    },
-    {
-      "id": "bili-popular",
-      "name": "B站·热门",
-      "category": "video",
-      "ok": true,
-      "count": 12
     },
     {
       "id": "ithome",
@@ -95,6 +81,20 @@
       "category": "travel",
       "ok": true,
       "count": 10
+    },
+    {
+      "id": "bili-popular",
+      "name": "B站·热门",
+      "category": "video",
+      "ok": true,
+      "count": 12
+    },
+    {
+      "id": "bili-game-rank",
+      "name": "B站·游戏区排行",
+      "category": "gaming",
+      "ok": true,
+      "count": 12
     },
     {
       "id": "gcores",
@@ -708,7 +708,7 @@
       "title": "尸潮将至｜《喋血复仇2》首曝PV",
       "url": "https://www.bilibili.com/video/BV16PCiztEJM",
       "publishedAt": "2026-12-11T03:08:18.000Z",
-      "summary": "UP：喋血复仇2 · 4395142 播放",
+      "summary": "UP：喋血复仇2 · 4398953 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
