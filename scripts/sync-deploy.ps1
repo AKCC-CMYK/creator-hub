@@ -25,9 +25,13 @@ Log '=== sync start ==='
 try {
   Set-Location $repo
 
-  # 1) 拉取远端（GitHub Action 可能刚提交过）
+  # 1) 拉取远端（GitHub Action 可能刚提交过；冲突时退回本地内容继续）
   $pull = & $git -c http.version=HTTP/1.1 -c http.schannelCheckRevoke=false pull --rebase origin main 2>&1
   $pull | ForEach-Object { Log "git: $_" }
+  if ($LASTEXITCODE -ne 0) {
+    Log 'pull failed, aborting rebase and continuing with local content'
+    & $git rebase --abort 2>&1 | ForEach-Object { Log "abort: $_" }
+  }
 
   # 2) 重新抓取聚合内容
   $collect = & $node 'scripts\collect.mjs' 2>&1
