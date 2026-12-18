@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:18:48.703Z",
+  "generatedAt": "2026-12-18T10:26:10.245Z",
   "categories": [
     {
       "id": "news",
@@ -34,6 +34,13 @@
   ],
   "sources": [
     {
+      "id": "xinhua-politics",
+      "name": "新华网·时政",
+      "category": "news",
+      "ok": true,
+      "count": 15
+    },
+    {
       "id": "chinanews",
       "name": "中国新闻网",
       "category": "news",
@@ -48,22 +55,16 @@
       "count": 10
     },
     {
-      "id": "xinhua-politics",
-      "name": "新华网·时政",
-      "category": "news",
-      "ok": true,
-      "count": 15
-    },
-    {
       "id": "bili-game-rank",
       "name": "B站·游戏区排行",
       "category": "gaming",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 0,
+      "error": "B站返回 code=-352"
     },
     {
-      "id": "sspai",
-      "name": "少数派",
+      "id": "qbitai",
+      "name": "量子位",
       "category": "ai",
       "ok": true,
       "count": 10
@@ -83,11 +84,11 @@
       "count": 10
     },
     {
-      "id": "gcores",
-      "name": "机核",
-      "category": "gaming",
+      "id": "sspai",
+      "name": "少数派",
+      "category": "ai",
       "ok": true,
-      "count": 12
+      "count": 10
     },
     {
       "id": "ithome",
@@ -97,11 +98,11 @@
       "count": 10
     },
     {
-      "id": "qbitai",
-      "name": "量子位",
-      "category": "ai",
+      "id": "gcores",
+      "name": "机核",
+      "category": "gaming",
       "ok": true,
-      "count": 10
+      "count": 12
     },
     {
       "id": "pinchain",
@@ -113,353 +114,515 @@
   ],
   "counts": {
     "ai": 20,
-    "gaming": 24,
+    "gaming": 12,
     "news": 40,
     "travel": 20,
     "video": 22
   },
   "items": [
     {
-      "title": "美国民俗恐怖惊悚游戏《血色鹿影》将于1月19日凌晨发售",
-      "url": "https://www.gcores.com/articles/223656",
-      "publishedAt": "2026-12-18T01:10:00.000Z",
-      "summary": "Daedalic Entertainment 与开发商 One O One Games 今日公布了民俗恐怖惊悚游戏《血色鹿影》的发售日期。游戏将于 2027年1月19日凌晨 发售。本次公布发售日期的同时，游戏也已开启预购，并在 Steam 推出 PC 试玩版。 《血色鹿影》现已开",
+      "title": "MINTROCKET公开“Dev Dive”年末视频，《潜水员戴夫》将推出官方模组支持",
+      "url": "https://www.gcores.com/articles/223725",
+      "publishedAt": "2026-12-18T10:23:54.000Z",
+      "summary": "韩国游戏公司MINTROCKET（CEO 黄载皓）通过官方YouTube频道公开“Dev Dive”年末视频，介绍了混合型海洋冒险游戏《潜水员戴夫》的官方模组支持计划，以及工作室新作的开发进展。 “Dev Dive”是由CEO黄载皓亲自主持的工作室近况视频。在本期年末视频中，他回",
       "source": "机核",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
     },
     {
-      "title": "美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750740.shtml",
-      "publishedAt": "2026-12-18T01:09:53.000Z",
-      "summary": "中新社华盛顿12月17日电 (记者 沙晗汀)美国国会参议院和众议院当地时间17日均投票推翻美国总统特朗普对公开更多爱泼斯坦案文件法案的否决，这意味着该法案将成为法律。",
+      "title": "TP-LINK 推出 BE6400 Wi-Fi 7 面板/吸顶 AP：PoE/DC 供电带 2.5G 网口，单只 799/899 元起",
+      "url": "https://www.ithome.com/1/044/251.htm",
+      "publishedAt": "2026-12-18T10:22:07.000Z",
+      "summary": "IT之家 12 月 18 日消息，TP-LINK 本周推出了两款 Wi-Fi 7 企业级无线接入点新品，分别为吸顶式 TL-7AP6420HC-PoE / DC 与面板式 TL-7AP6420HI-PoE，单只售价 899 元与 799 元。 两款产品均归属 BE6400 规格，",
+      "source": "IT之家",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuaXRob21l"
+    },
+    {
+      "title": "2026东南现代农业博览会·花卉博览会在福建漳州开幕",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751163.shtml",
+      "publishedAt": "2026-12-18T10:19:36.000Z",
+      "summary": "图为农博会上展销的食用菌。中新社记者 张斌 摄 图为农博会上展示的各种农产品。中新社记者 张斌 摄 图为农博会上展销的盆景。中新社记者 张斌 摄 图为民众在农博会上参观。中新社记者 张斌 摄 图为农博会闽台融合馆内展销的台湾农业机械。中新社记者 张斌 摄 图为民众在农博会展馆内参",
       "source": "中国新闻网",
       "category": "news",
       "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
     },
     {
-      "title": "美国30年期贷款利率降至7.15% 为5周来最低值",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750762.shtml",
-      "publishedAt": "2026-12-18T01:07:53.000Z",
-      "summary": "中新社华盛顿12月17日电 (记者 沙晗汀)美国住房金融机构房地美(Freddie Mac)当地时间17日公布数据显示，美国30年期固定抵押贷款平均利率降至7.15%，是近5周以来的最低值。",
+      "title": "河南南阳：冬日百合采收忙",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751190.shtml",
+      "publishedAt": "2026-12-18T10:18:00.000Z",
+      "summary": "图为工作人员采收百合花。 高嵩 摄 图为工作人员采收百合花。 高嵩 摄 图为工作人员采收百合花。高嵩 摄 图为工作人员采收百合花。 高嵩 摄 图为工作人员采收百合花。 高嵩 摄 图为工作人员采收百合花。 高嵩 摄",
       "source": "中国新闻网",
       "category": "news",
       "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
     },
     {
-      "title": "法国出生大熊猫双胞胎“欢黎黎”和“圆嘟嘟”启程回国",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750766.shtml",
-      "publishedAt": "2026-12-18T01:06:27.000Z",
-      "summary": "中新社巴黎12月17日电 (记者 李洋)法国出生的大熊猫双胞胎“欢黎黎”和“圆嘟嘟”当地时间17日启程回国。",
-      "source": "中国新闻网",
-      "category": "news",
-      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
-    },
-    {
-      "title": "2027研考准备就绪！教育部提醒广大考生诚信考试",
-      "url": "https://www.chinanews.com.cn/${mypath}/2026/12-18/10750776.shtml",
-      "publishedAt": "2026-12-18T01:06:11.000Z",
-      "summary": "中新网12月18日电 据“微言教育”微信公众号消息，2027年全国硕士研究生招生考试将于2026年12月19日至20日举行。教育部深入学习贯彻党的二十届五中全会精神，坚持以考生为中心，会同国家教育统一考试工作部际联席会议各成员单位，召开研考安全工作视频会议、印发专项工作文件，全面",
-      "source": "中国新闻网",
-      "category": "news",
-      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
-    },
-    {
-      "title": "俄外交部：日方须以实际行动重新审视对俄政策",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750763.shtml",
-      "publishedAt": "2026-12-18T01:05:19.000Z",
-      "summary": "中新社莫斯科12月17日电 俄罗斯外交部发言人扎哈罗娃17日就日本驻俄大使武藤显的相关言论回答媒体提问时表示，只有日方以具体行动证明其重新审视了当前对俄不友好政策，恢复两国全面政治对话与经济往来的道路才可能开启。",
-      "source": "中国新闻网",
-      "category": "news",
-      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
-    },
-    {
-      "title": "低温持续 部分高速国省干道路段将受降雪影响",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750775.shtml",
-      "publishedAt": "2026-12-18T01:04:11.000Z",
-      "summary": "昨天(17日)，中国气象局与交通运输部联合发布全国主要公路气象预报，湖北、陕西、甘肃、河南、重庆、安徽和西藏等地部分地区有中到大雪或雨夹雪。",
-      "source": "中国新闻网",
-      "category": "news",
-      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
-    },
-    {
-      "title": "巴西央行下调2027年经济增长预期至0.7%",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750761.shtml",
-      "publishedAt": "2026-12-18T01:01:53.000Z",
-      "summary": "中新社圣保罗12月17日电 (记者 林春茵)巴西中央银行17日发布今年最后一期《货币政策报告》，将2027年巴西国内生产总值(GDP)增长预期由1.4%下调至0.7%，同时将2026年经济增长预期由1.8%下调至1.7%。",
-      "source": "中国新闻网",
-      "category": "news",
-      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
-    },
-    {
-      "title": "《勇闯死人谷：暗黑之日》1.0正式版27年3月10日上线",
-      "url": "https://www.gcores.com/articles/223653",
-      "publishedAt": "2026-12-18T01:00:00.000Z",
-      "summary": "丧尸末日生存游戏《勇闯死人谷：暗黑之日》1.0 正式版将于 2027 年 3 月 10 日推出；价格将于北京时间 2027 年 1 月 5 日上调至 ￥98，眼下游戏正在参加 Steam 冬季特卖，折后 ￥68.80 ——这是涨价前最后一次以史低价入手的窗口。 由 PikPok开",
+      "title": "Steam冬季特卖开启：《逃脱者2》《永恒空间》等游戏最高优惠90%",
+      "url": "https://www.gcores.com/articles/223724",
+      "publishedAt": "2026-12-18T10:16:26.000Z",
+      "summary": "Steam冬季特卖现已开启，活动将持续至 2027年1月4日 。Team17、Daedalic Entertainment、astragon Entertainment、Curveball Games、Rockfish 等多家发行商与开发团队携旗下作品参与促销，涵盖合作游戏、动作",
       "source": "机核",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
     },
     {
-      "title": "特朗普的否决被否决了",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750774.shtml",
-      "publishedAt": "2026-12-18T00:58:49.000Z",
-      "summary": "特朗普的否决被否决了｜国际早察",
+      "title": "山西汾阳新石器时代遗址呈现仰韶文化向龙山文化过渡",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751207.shtml",
+      "publishedAt": "2026-12-18T10:14:42.000Z",
+      "summary": "中新社太原12月18日电 (记者 杨静 胡健)山西省考古研究院18日公布山西汾阳西门外遗址发掘资料。该遗址处于仰韶文化晚期至龙山文化早期过渡阶段，为研究晋中地区同时期文化的交流与发展提供了新材料。",
       "source": "中国新闻网",
       "category": "news",
       "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
     },
     {
-      "title": "事关看病就医、医保报销等 未来5年国家这样规划",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750773.shtml",
-      "publishedAt": "2026-12-18T00:57:57.000Z",
-      "summary": "我国目前乡镇有卫生院、村里有卫生室、街道配社区卫生服务中心，基层是老百姓看病的第一站，国家卫生健康委等七部门新发布的《基层卫生健康发展“十五五”规划》，把基层医疗网织得更密，还推动上级医院专家常态化下沉，让常见病在“家门口”就能得到靠谱诊疗。",
+      "title": "奉新县召开法院工作和检察工作协商会暨优化营商环境民主监督工作情况通报会",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751206.shtml",
+      "publishedAt": "2026-12-18T10:13:54.000Z",
+      "summary": "12月17日，奉新县召开法院工作和检察工作协商会暨优化营商环境民主监督工作情况通报会。县委常委、统战部部长兰敏出席会议并讲话。民革奉新县总支、县工商联、县知联会、县新联会班子成员和无党派代表人士，以及县法院、县检察院、县营商环境服务中心分管负责同志共40余人参会。",
       "source": "中国新闻网",
       "category": "news",
       "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
     },
     {
-      "title": "蔚来预告全新 ET5T 座舱细节：冰箱彩电大沙发齐上阵，还加上了手套箱",
-      "url": "https://www.ithome.com/1/043/820.htm",
-      "publishedAt": "2026-12-18T00:57:48.000Z",
-      "summary": "IT之家 12 月 18 日消息，今天上午，蔚来公布了一组全新 ET5T 的座舱预告图，详细地展示了整体布局和部分配置。 从图片来看，新车前排座椅支持完全放倒，可与后排座椅组成一张“大床”；车顶配有可旋转吸顶屏，中央扶手后方则是车载冷暖箱，上方的控制屏显示，其温域可达-10℃ 至",
-      "source": "IT之家",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuaXRob21l"
-    },
-    {
-      "title": "“十五五”噪声治理出新方案 全国夜间声环境达标率2030年要达90%",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750772.shtml",
-      "publishedAt": "2026-12-18T00:53:34.000Z",
-      "summary": "夜间施工、飙车炸街、邻里装修，这些噪声困扰着不少居民。生态环境部等部门近日印发《“十五五” 噪声污染防治行动计划》，明确一系列务实举措，持续改善声环境，让大家睡得更安稳。",
+      "title": "民革吉林省委会举办基层组织负责人培训班",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751202.shtml",
+      "publishedAt": "2026-12-18T10:13:36.000Z",
+      "summary": "近日，民革吉林省委会在长春举办基层组织负责人培训班。民革吉林省委会专职副主委闫铎向学员宣讲中共二十届五中全会精神。他强调，民革基层组织负责同志要以党为师，持之以恒从全面从严治党的要求中汲取智慧力量，坚守合作初心，传承优良传统，巩固拓展“参政为公、实干为民”主题教育成果，从严加强自",
       "source": "中国新闻网",
       "category": "news",
       "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
     },
     {
-      "title": "特斯拉上架 Roadster 主题卫衣，袖子印有“会飞的跑车”腾空图案",
-      "url": "https://www.ithome.com/1/043/819.htm",
-      "publishedAt": "2026-12-18T00:49:14.000Z",
-      "summary": "IT之家 12 月 18 日消息，特斯拉官方商店昨日（12 月 17 日）上架名为 Roadster Launch Hoodie 的全新连帽卫衣，以特斯拉新一代 Roadster 跑车的发布为主题，售价 95 美元 （IT之家注：现汇率约合 637.7 元人民币） 。 该连帽卫衣",
-      "source": "IT之家",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuaXRob21l"
-    },
-    {
-      "title": "新海诚全新动画电影《窓》正式公布",
-      "url": "https://www.gcores.com/articles/223661",
-      "publishedAt": "2026-12-18T00:45:00.000Z",
-      "summary": "时隔5年，新海诚导演宣布全新动画电影《窓》（暂译《窗》），将于2027年上映。据悉，主角是名叫稻穗的少女，配音为稻垣来泉。本作写到了少女之间的羁绊、与少年的相遇，以及围绕家庭和共同体的故事。故事跨度达到数亿公里和数千年，尺度远超日常生活。 新海诚表示，很多有才华又充满热情的工作人",
-      "source": "机核",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
-    },
-    {
-      "title": "“小”商品带动“大”文旅：旅游商品如何打开文旅消费新空间",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750771.shtml",
-      "publishedAt": "2026-12-18T00:40:22.000Z",
-      "summary": "兵马俑能开口说陕西话？香气四溢的“肉夹馍”如何变身年轻人的解压神器？近日，2026特色旅游商品大赛在内蒙古自治区鄂尔多斯市落下帷幕。来自30个省(区、市)的2000多家企事业单位参赛，最终120件作品摘得金牌，240件获得银牌，240件拿下铜牌。",
+      "title": "河南：交警联合多部门冰雪路上保畅通",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751159.shtml",
+      "publishedAt": "2026-12-18T10:13:22.000Z",
+      "summary": "连日来，河南迎来大范围雨雪冰冻天气。河南高速交警联合路政、养护等部门昼夜轮流上路，重点盯守桥梁、匝道等易结冰路段。除雪车在前铲冰除雪，警车在后压速带道，护送车辆一辆接一辆地安全通过结冰路段。河南高速交警总队供图 连日来，河南迎来大范围雨雪冰冻天气。河南高速交警联合路政、养护等部门",
       "source": "中国新闻网",
       "category": "news",
       "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
     },
     {
-      "title": "《s&box》现已转为免费游玩，全面完善游戏体验",
-      "url": "https://www.gcores.com/articles/223664",
-      "publishedAt": "2026-12-18T00:38:00.000Z",
-      "summary": "《s&box》现已转为免费游玩，重心也重新回到沙盒模式。团队表示，此前做游戏引擎有些过于投入，忘了游戏本身的体验才是最重要的。现在，Garry 现已参与制作，插件功能也同步回归。团队认为，整体游戏体验颇为接近《盖瑞模组》。此前购买或免费领取《s&box》的玩家只要仍持有游戏，就能",
-      "source": "机核",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
-    },
-    {
-      "title": "安卓版 OpenAI Skydive 登场：0.1 秒听懂指令，AI 可看菜单找最便宜拉面",
-      "url": "https://www.ithome.com/1/043/817.htm",
-      "publishedAt": "2026-12-18T00:35:17.000Z",
-      "summary": "IT之家 12 月 18 日消息，开发者保罗 · 罗森（Paolo Rosson）昨日（12 月 17 日）在 X 平台发布推文， 展示了在 三星 Galaxy Z Fold8 折叠手机上，成功复刻了 OpenAI 的 Skydive 核心交互功能，实现完全本地化的语音控制体验。",
-      "source": "IT之家",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuaXRob21l"
-    },
-    {
-      "title": "上门维修“两头喊难”难题何解？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750770.shtml",
-      "publishedAt": "2026-12-18T00:35:09.000Z",
-      "summary": "消费者吐槽维修难、维修贵，师傅反映平台抽成高、难挣钱",
+      "title": "江西上高：统战聚力 富“甲”一方",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751198.shtml",
+      "publishedAt": "2026-12-18T10:13:16.000Z",
+      "summary": "走进上高县南港镇梅沙村，规划整齐的甲鱼养殖基地映入眼帘。池塘上薄雾未散，青灰色的甲鱼已陆续爬上岸边晒背，村民们在塘口忙着拌料、投喂、巡查，一筐筐鲜活甲鱼正待装车，即将发往周边市场。",
       "source": "中国新闻网",
       "category": "news",
       "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
     },
     {
-      "title": "华丽枪战动作游戏《GUNGRAVE G.O.R.E: BLOOD HEAT》2027年3月25日发售",
-      "url": "https://www.gcores.com/articles/223666",
-      "publishedAt": "2026-12-18T00:33:00.000Z",
-      "summary": "世嘉宣布，由IGGYMOB开发的动作游戏《GUNGRAVE G.O.R.E: BLOOD HEAT》将于2027年3月25日正式发售，登陆PlayStation 5、PC（Steam）平台。世嘉与IGGYMOB/Lithium-for-earth签订联合发行协议，将负责本作在日本",
-      "source": "机核",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
-    },
-    {
-      "title": "知情人士称吉利确实正与沃尔沃洽谈欧洲工厂产能合作，预计很快公告",
-      "url": "https://www.ithome.com/1/043/816.htm",
-      "publishedAt": "2026-12-18T00:30:55.000Z",
-      "summary": "IT之家 12 月 18 日消息，蓝鲸汽车 17 日晚间援引知情人士消息称， 吉利确实正与沃尔沃洽谈欧洲工厂产能合作， 预计很快将发公告。 知情人士透露，这属于吉利在欧洲落地本地化生产战略的一部分。“吉利的出海战略，一直就是合作共赢，后续 利用欧洲合作伙伴的产能，可以快速导入产品",
-      "source": "IT之家",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuaXRob21l"
-    },
-    {
-      "title": "Valve 发布 SteamOS 3.9.10 Beta 更新：修复 Steam Deck 掌机误报充电速度过慢问题",
-      "url": "https://www.ithome.com/1/043/815.htm",
-      "publishedAt": "2026-12-18T00:30:33.000Z",
-      "summary": "IT之家 12 月 18 日消息，Valve 今天面向 SteamOS Beta 测试通道推送了版本号为 3.9.10 的系统更新，本次更新重点修复了 Steam Deck 在部分充电场景下误报「慢充电器」的问题，并附带安全与稳定性修复。IT之家附 Steam 官方公告链接（ h",
-      "source": "IT之家",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuaXRob21l"
-    },
-    {
-      "title": "制造商 Sideshow 官宣与 Rockstar 合作，将推出《GTA6》1/6 比例收藏手办",
-      "url": "https://www.ithome.com/1/043/814.htm",
-      "publishedAt": "2026-12-18T00:28:18.000Z",
-      "summary": "IT之家 12 月 18 日消息，Sideshow Collectibles 宣布与 Rockstar Games 达成合作，双方将推出《GTA 6》官方授权的 1/6 比例收藏手办。作为参考，官方推出的《GTA 6》收藏版 仅附带了游戏动画里的“鳄鱼麦加”雕像 。 目前，Sid",
-      "source": "IT之家",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuaXRob21l"
-    },
-    {
-      "title": "基层医疗，如何让基层群众有“医”靠？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750767.shtml",
-      "publishedAt": "2026-12-18T00:25:03.000Z",
-      "summary": "近日，国家卫生健康委、国家发展改革委等7个部门联合印发了《基层卫生健康发展“十五五”规划》。",
+      "title": "今年前11个月中国快递业务量同比增长3.5%",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751197.shtml",
+      "publishedAt": "2026-12-18T10:12:58.000Z",
+      "summary": "中新社北京12月18日电 (记者 王梦瑶)中国国家邮政局18日发布的数据显示，今年1-11月，中国快递业务量累计完成1869.9亿件，同比增长3.5%。",
       "source": "中国新闻网",
       "category": "news",
       "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
     },
     {
-      "title": "《巫师 4》总监谈《GTA 6》：确实震撼，我们要懂得取舍、把力气用对地方",
-      "url": "https://www.ithome.com/1/043/813.htm",
-      "publishedAt": "2026-12-18T00:20:59.000Z",
-      "summary": "IT之家 12 月 18 日消息，过去一个月，全球游戏开发商看着《GTA 6》，心里都捏了一把汗。《GTA 6》的火爆为虚拟世界的交互性树立了新标杆，同行面临的门槛也随之提高，哪怕他们没有数千名员工，也拿不出《GTA 6》估计超过 10 亿美元 （IT之家注：现汇率约合 67.1",
-      "source": "IT之家",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuaXRob21l"
-    },
-    {
-      "title": "全国流感处于中流行水平 人偏肺病毒检测阳性率有上升",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750765.shtml",
-      "publishedAt": "2026-12-18T00:20:51.000Z",
-      "summary": "中国疾控中心17日发布的12月7日—12月13日全国急性呼吸道传染病哨点监测情况显示，哨点医院门急诊流感样病例呼吸道样本检测阳性率前三位病原体为流感病毒(41.6%)、人偏肺病毒(6.6%)、鼻病毒(5.7%)。",
+      "title": "青海西宁：湿地公园雪景美如画",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751157.shtml",
+      "publishedAt": "2026-12-18T10:12:56.000Z",
+      "summary": "12月18日，受寒潮影响，青海西宁迎来降雪，北川湿地公园内银装素裹，吸引市民前来赏雪。中新社记者 张忠苹 摄 12月18日，受寒潮影响，青海西宁迎来降雪，北川湿地公园内银装素裹，吸引市民前来赏雪。中新社记者 张忠苹 摄",
       "source": "中国新闻网",
       "category": "news",
       "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
     },
     {
-      "title": "开发者成功在苹果 iPhone SE 上运行 iOS 6.1.4：支持 GPU Metal 加速、已放出快捷安装工具",
-      "url": "https://www.ithome.com/1/043/812.htm",
-      "publishedAt": "2026-12-18T00:18:11.000Z",
-      "summary": "IT之家 12 月 18 日消息，开发者 Snowdev9909 宣布成功令苹果 iPhone SE 运行 iOS 6.1.4 系统，并实现 GPU Metal 加速，该项目目前已发布在 GitHub，支持 Linux 和 macOS 平台，用户可以自行通过快捷工具将 iOS 6",
-      "source": "IT之家",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuaXRob21l"
-    },
-    {
-      "title": "微软 Win11 原生应用团队成立不到 9 个月，灵魂人物宣布离职",
-      "url": "https://www.ithome.com/1/043/811.htm",
-      "publishedAt": "2026-12-18T00:11:43.000Z",
-      "summary": "IT之家 12 月 18 日消息，科技媒体 Windows Latest 昨日（12 月 17 日）发布博文， 报道称鲁迪 · 胡恩（Rudy Huyn）宣布从微软离职，恐影响 Windows 11 原生 WinUI 生态开发。 IT之家援引博文介绍，胡恩离职前在微软担任合作伙伴",
-      "source": "IT之家",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuaXRob21l"
-    },
-    {
-      "title": "旅法大熊猫“圆嘟嘟”“欢黎黎” 平安接返回国",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750759.shtml",
-      "publishedAt": "2026-12-18T00:07:00.000Z",
-      "summary": "中新网12月18日电 据中国动物园协会微信公众号消息，中国动物园协会与法国博瓦勒动物园于2011年12月签署合作协议，开展大熊猫保护与研究项目，取得预期成果。中法双方经友好协商和充分准备，于今日7点04分将旅法大熊猫“欢黎黎”(雌性，2021年8月生)“圆嘟嘟”(雌性，2021年",
+      "title": "横琴口岸澳门单牌车年通行量首次突破300万辆次",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751196.shtml",
+      "publishedAt": "2026-12-18T10:12:32.000Z",
+      "summary": "中新网珠海12月18日电 (邓媛雯 何天洋)珠海边检总站横琴边检站18日公布，截至12月17日，今年以来经横琴口岸出入境的澳门单牌车已超过300万辆次，同比增长36.4%。这是横琴口岸开通以来，澳门单牌车在自然年内通行量首次突破300万辆次。",
       "source": "中国新闻网",
       "category": "news",
       "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
     },
     {
-      "title": "Steam 2026 冬季特卖正式开启：数千款游戏大幅折扣，同步启动第十届 Steam 大奖终选投票",
-      "url": "https://www.ithome.com/1/043/788.htm",
-      "publishedAt": "2026-12-17T18:00:30.000Z",
-      "summary": "IT之家 12 月 18 日消息，Valve 正式开启 Steam 2026 冬季特卖。 与此同时， 第十届 Steam 大奖 终选投票也同步启动，玩家可在特卖期间为各奖项入围作品投票。IT之家附 Steam 官方活动页面（ https://store.steampowered.",
+      "title": "Counterpoint 预测：三星电子 2026 年重夺 DRAM 市占王座，长鑫份额逼近一成",
+      "url": "https://www.ithome.com/1/044/249.htm",
+      "publishedAt": "2026-12-18T10:12:03.000Z",
+      "summary": "IT之家 12 月 18 日消息，Counterpoint Research 韩国当地时间今日发布预测： 三星电子有望在 2026 年赢回按收入计的 DRAM 内存市占第一位置 ，而 长鑫存储的全年整体市占将达到 9% 。 SK 海力士 2025 年凭借 HBM 业务的强势表现，",
       "source": "IT之家",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuaXRob21l"
     },
     {
-      "title": "给不爱刷赛季的西蒙安利《流放之路2》，成了！｜《安利之王》第6期",
-      "url": "https://www.gcores.com/radios/223429",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "summary": "本期时间轴制作：猪猪米 我先声明啊，我就玩一遍剧情。 ]]>",
+      "title": "台湾演员在浙江：故乡有亲人 逐梦有新戏",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751195.shtml",
+      "publishedAt": "2026-12-18T10:11:40.000Z",
+      "summary": "中新网金华12月18日电 (刘子琳)“Action！”近日，在浙江东阳横店影视城的一场试镜中，来自台湾的演员钱薇真拿起场记板，利落地打下一板。“我面试的角色是场记，我很喜欢这个角色，也想给自己的2026年打个板。”她笑着说。",
+      "source": "中国新闻网",
+      "category": "news",
+      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
+    },
+    {
+      "title": "湖北咸丰：“冰花”扮靓鄂西林海",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751154.shtml",
+      "publishedAt": "2026-12-18T10:11:40.000Z",
+      "summary": "图为连绵杉树披上银装。杜迪纳 摄 图为彩色的缆车在雾凇林海间穿梭。王彪 摄 图为苍茫雾气与连绵的雪松林海交汇。王彪 摄 图为车辆行驶在蜿蜒的雪林公路上。冉启锐 摄 图为公路在雾凇林海中“划”出一道弧线。冉启锐 摄",
+      "source": "中国新闻网",
+      "category": "news",
+      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
+    },
+    {
+      "title": "残奥冠军彭秋萍广西残特奥会揽四金 32岁“泳”士转身执教鞭",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-18/10751194.shtml",
+      "publishedAt": "2026-12-18T10:11:34.000Z",
+      "summary": "中新网广西北海12月18日电 题：残奥冠军彭秋萍广西残特奥会揽四金 32岁“泳”士转身执教鞭",
+      "source": "中国新闻网",
+      "category": "news",
+      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
+    },
+    {
+      "title": "军国主义“独轮车”，注定翻车｜新漫评",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751146.shtml",
+      "publishedAt": "2026-12-18T10:11:14.000Z",
+      "summary": "12月18日，日本政府通过内阁决议，正式确定新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。高市早苗政府打着所谓“强化防卫”的旗号，大肆渲染安全威胁，实则一步步突破战后和平体制，掏空“专守防卫”原则，为日本军事扩张开辟道路。",
+      "source": "中国新闻网",
+      "category": "news",
+      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
+    },
+    {
+      "title": "萝北至阿穆尔捷特浮箱固冰通道正式通关",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751193.shtml",
+      "publishedAt": "2026-12-18T10:10:58.000Z",
+      "summary": "中新网鹤岗12月18日电(刘晓晨)12月18日，2026年—2027年中国萝北至俄罗斯阿穆尔捷特口岸浮箱固冰通道正式通关。该通道较往年提前近半个月具备通行条件，进一步延长了冬季口岸有效通关时间，为对俄经贸往来提供了更稳定的运输保障。",
+      "source": "中国新闻网",
+      "category": "news",
+      "id": "aHR0cHM6Ly93d3cuY2hpbmFu"
+    },
+    {
+      "title": "长城魏牌 V8X / V9X EV 上市：搭载全球首款龙鳞甲混合固液超充电池，限时权益价 26.98 万元起",
+      "url": "https://www.ithome.com/1/044/241.htm",
+      "publishedAt": "2026-12-18T10:06:57.000Z",
+      "summary": "IT之家 12 月 18 日消息，魏牌 V9X 和 V8X EV 正式上市，其中魏牌 V8X EV 限时权益价 26.98 万元 ；魏牌 V9X EV 限时权益价 34.98 万元 。 两款新车在设计方面与在售的插电混动车型保持一致，亮点是 搭载全球首款龙鳞甲混合固液超充电池 。",
+      "source": "IT之家",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuaXRob21l"
+    },
+    {
+      "title": "模拟游戏发行商astragon旗下多款模拟游戏参与Steam冬季特卖",
+      "url": "https://www.gcores.com/articles/223722",
+      "publishedAt": "2026-12-18T10:02:17.000Z",
+      "summary": "Steam冬季特卖现已开启，并将持续至2027年1月4日。活动期间，玩家可优惠购买 astragon Entertainment 旗下多款模拟游戏。无论是想挑选一份游戏礼物，还是准备在新年开启一段新旅程，都可以趁此机会看看有没有心仪之作。祝大家节日愉快！ 本次参与特卖的游戏及折扣",
       "source": "机核",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
     },
     {
-      "title": "“音乐将会与主线故事深度绑定”｜聊聊最新的《异于天堂》线下试玩",
-      "url": "https://www.gcores.com/radios/223659",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "summary": "感谢世嘉的邀请，让我有幸提前试玩到了《STRANGER THAN HEAVEN》（异于天堂）的五个切片。在超过3小时的试玩体验中，让我对游戏的战斗、BOSS、剧情，以及地图探索上有了一个初步的了解。操控两只手的战斗好玩吗，作为音乐制作人的玩法又是如何呈现的呢？ ]]>",
+      "title": "小米米家智能净烟机 3 开启预售：新增燃气监测功能，2499 元",
+      "url": "https://www.ithome.com/1/044/223.htm",
+      "publishedAt": "2026-12-18T10:00:08.000Z",
+      "summary": "IT之家 12 月 18 日消息，小米今日宣布米家智能净烟机 3 开启预售，12 月 30 日晚 8 点新品首发，预售价 2499 元。 据介绍，新品搭载 三重净烟专利 （四涡捕集气旋、高速后倾气流、防逸阻隔气帘），搭载新一代直流变频电机，风速达 14m/s，相比上代提升 17%",
+      "source": "IT之家",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuaXRob21l"
+    },
+    {
+      "title": "特别好评一战生存恐怖《战壕惊魂：导演剪辑版》现已登陆更多平台",
+      "url": "https://www.gcores.com/articles/223716",
+      "publishedAt": "2026-12-18T09:56:07.000Z",
+      "summary": "Team17 与 Catchweight Studio 宣布，《战壕惊魂：导演剪辑版》现已登陆 Xbox Series X|S、Xbox One、PlayStation 5、PlayStation 4、Nintendo Switch、GOG 和 Epic Games Store。",
       "source": "机核",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
     },
     {
-      "title": "「机品#18」30分钟品鉴《STRANGER THAN HEAVEN》（异于天堂）试玩全关卡",
-      "url": "https://www.gcores.com/videos/223657",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "summary": "感谢世嘉的邀请，让我有幸提前试玩到了《STRANGER THAN HEAVEN》（异于天堂）的五个切片。在超过3小时的试玩体验中，让我对游戏的战斗、BOSS、剧情，以及地图探索上有了一个初步的了解。操控两只手的战斗好玩吗，作为演出策划师的玩法又是如何呈现的呢？ 目前Ps5与Xbo",
+      "title": "威刚再度联动《电锯人：蕾塞篇》电影，推出主题固态硬盘和闪存盘",
+      "url": "https://www.ithome.com/1/044/220.htm",
+      "publishedAt": "2026-12-18T09:53:56.000Z",
+      "summary": "IT之家 12 月 18 日消息，威刚 (ADATA) 今日宣布在日本市场与《电锯人：蕾塞篇》电影展开二次联动，推出主题固态硬盘和闪存盘。 联名固态硬盘基于 LEGEND 900 PRO 打造，容量 1TB， 拥有蕾塞主题外包装 ；而联名闪存盘采用无盖旋转结构，提供 USB-A ",
+      "source": "IT之家",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuaXRob21l"
+    },
+    {
+      "title": "科学家探测到 11.5 光年外红矮星射电信号：频率仅 42-50 MHz，刷新太阳系外最低频纪录",
+      "url": "https://www.ithome.com/1/044/219.htm",
+      "publishedAt": "2026-12-18T09:51:19.000Z",
+      "summary": "IT之家 12 月 18 日消息，由荷兰射电天文学研究所（ASTRON）牵头的国际研究团队利用欧洲低频阵列（LOFAR）射电望远镜，在距离地球约 11.5 光年的红矮星 GJ 725A 附近探测到一种罕见的射电信号，频率范围为 42-50 MHz。 这是目前已确认的太阳系外恒星系",
+      "source": "IT之家",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuaXRob21l"
+    },
+    {
+      "title": "三星面向移动设备的 LPDDR6 内存预计于 2027 年底推出",
+      "url": "https://www.ithome.com/1/044/218.htm",
+      "publishedAt": "2026-12-18T09:49:56.000Z",
+      "summary": "IT之家 12 月 18 日消息，据韩媒 The Elec 报道，三星电子设备解决方案（DS）部门存储事业部商品企划团队负责人崔长锡于当地时间 16 日在首尔举行的人工智能半导体未来技术会议上表示：“从明年开始，多家 GPU 和 CPU 企业将采用基于 LPDDR6 的服务器用内",
+      "source": "IT之家",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuaXRob21l"
+    },
+    {
+      "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
+      "url": "https://www.ithome.com/1/044/217.htm",
+      "publishedAt": "2026-12-18T09:46:58.000Z",
+      "summary": "IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示， 计划此后每年发布该报告 ，公",
+      "source": "IT之家",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuaXRob21l"
+    },
+    {
+      "title": "《Fate/EXTRA Record》免费体验版上线，正式版 2027 年 1 月 28 日发行",
+      "url": "https://www.ithome.com/1/044/199.htm",
+      "publishedAt": "2026-12-18T09:37:43.000Z",
+      "summary": "IT之家 12 月 18 日消息，TYPE-MOON 角色扮演游戏《 Fate/EXTRA Record》现已开放免费体验版下载。 玩家可以体验从游戏正片开头到第一回战结束的内容 ，存档数据继承也可继承到正式版中。 IT之家了解到，《 Fate/EXTRA Record》是对 P",
+      "source": "IT之家",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuaXRob21l"
+    },
+    {
+      "title": "7399 元起飞牛 EVO6 PRO 六盘位 NAS 开售：AMD R7 H255、英特尔 i5-13500H 双平台可选，285W 内置电源 + 万兆网口",
+      "url": "https://www.ithome.com/1/044/198.htm",
+      "publishedAt": "2026-12-18T09:36:49.000Z",
+      "summary": "IT之家 12 月 18 日消息，飞牛全新六盘位 NAS 新品 EVO6 PRO 今日 16:00 正式开售，提供英特尔、AMD 双平台及两种内存版本可选，首发赠送价值 2999 元的企业版素材库软件。IT之家汇总如下： 英特尔 16G DDR4 首发价：7399 元 英特尔 3",
+      "source": "IT之家",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuaXRob21l"
+    },
+    {
+      "title": "绚烂绘卷和风动作RPG《胧村正怪奇谭》公布“起义·鬼娘”实机演示",
+      "url": "https://www.gcores.com/articles/223715",
+      "publishedAt": "2026-12-18T09:24:11.000Z",
+      "summary": "Marvelous Inc. 今日宣布，预计将于 2027 年 2 月 4 日（周四）在 Nintendo Switch 2 / Nintendo Switch / PlayStation 5 / Steam 平台正式发售的绚烂绘卷和风动作 RPG《胧村正怪奇谭》，于今日正式公开",
       "source": "机核",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
     },
     {
-      "title": "“演艺事业玩法将与故事深度绑定”｜《STRANGER THAN HEAVEN》制作人阪本宽之现场访谈",
-      "url": "https://www.gcores.com/articles/223654",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "summary": "当我看到《异于天堂》的线下试玩的地点在一家酒吧的时候，我立刻有一种在游戏里完成什么支线任务的感觉。 12月的上海，气温诡异地升到了30度，阳光直射，只能让我眯着眼睛。入口黑洞洞的，是我独自一人永远也不会走入的空间。进门，温度骤降10度，顺着充满诱惑的黑红灯光，旋转向下走了三层的楼",
+      "title": "《足球经理27》多平台开启8折首促！同步介绍全新多人模式“洗牌选秀”",
+      "url": "https://www.gcores.com/articles/223714",
+      "publishedAt": "2026-12-18T09:22:35.000Z",
+      "summary": "­­世嘉宣布，Sports Interactive工作室打造的经典足球俱乐部模拟经营游戏系列“足球经理（Football Manager）”全新作《足球经理27》（Football Manager 27，后文简称《FM27》）自今日（12月18日）起，在PC（Steam/Epic",
       "source": "机核",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
     },
     {
-      "title": "轻肉鸽塔防自走棋《地城安保公司》定档2027年1月25日正式发售",
-      "url": "https://www.gcores.com/articles/223642",
-      "publishedAt": "2026-12-17T13:49:59.000Z",
-      "summary": "由加拿大独立游戏工作室 KRNK Studios 研发的融合轻度 Rogue 与地下城建造玩法的塔防游戏《地城安保公司》（Underground Security Inc.）定档，游戏将在2027年1月25日在Steam平台正式发售。玩家可前往 Steam 商店页下载官方中文的试",
+      "title": "2026年的3D打印，进化成什么样了？",
+      "url": "https://www.bilibili.com/video/BV1Y5UYzQErF",
+      "publishedAt": "2026-12-18T09:00:00.000Z",
+      "summary": "UP：影视飓风 · 124147 播放",
+      "source": "B站·热门",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
+    },
+    {
+      "title": "癌症问题，录音笔VOL.850",
+      "url": "https://www.gcores.com/radios/223697",
+      "publishedAt": "2026-12-18T09:00:00.000Z",
+      "summary": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在",
       "source": "机核",
       "category": "gaming",
       "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
     },
     {
-      "title": "同程旅行:跨年夜当天机票 酒店预订热度快速上涨",
-      "url": "https://www.pinchain.com/article/354214",
-      "publishedAt": "2026-12-17T13:35:07.000Z",
-      "summary": "同程旅行数据显示，截至12月17日，平台上“跨年夜”“跨年烟花”、“跨年倒数”等相关关键词搜索热度月环比飙涨376%；2027跨年当天机票、酒店预订热度快速上涨，月环比涨幅均超过两倍。",
+      "title": "游戏内容编辑实习生｜机核招聘",
+      "url": "https://www.gcores.com/articles/223690",
+      "publishedAt": "2026-12-18T09:00:00.000Z",
+      "summary": "基础需求： 喜欢机核，了解机核在做的事； 熟悉机核内容与社区文化，有亲和力，有较强的团队沟通和协作能力； 兴趣广泛； 执行力强，在所从事领域有足够的专业程度。 如果满足以上的基础需求，请往下看，并在投递简历时注意： 除个人简历外，请附上以下内容： 一份简要的个人游戏经历介绍，包括",
+      "source": "机核",
+      "category": "gaming",
+      "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
+    },
+    {
+      "title": "《双点博物馆》新增三款数码宇宙联动游戏",
+      "url": "https://www.gcores.com/articles/223709",
+      "publishedAt": "2026-12-18T08:51:37.000Z",
+      "summary": "世嘉宣布，旗下双点工作室开发的《双点博物馆》最新数码宇宙免费更新现已正式上线，带来《Strange Horticulture》《Strange Antiquities》和《酒馆带老板》三款游戏的联动内容。 在本次联动内容中，专家可通过访问数码宇宙中的三个全新调查点，探索三个全新世",
+      "source": "机核",
+      "category": "gaming",
+      "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
+    },
+    {
+      "title": "《暮光之城》全系列定档，2027年1月内地大银幕心动相见",
+      "url": "https://www.gcores.com/articles/223708",
+      "publishedAt": "2026-12-18T08:42:38.000Z",
+      "summary": "由中国电影集团公司进口，中国电影产业集团股份有限公司发行、译制，之江影业传媒协助推广的《暮光之城》全系列电影今日正式官宣定档2027年开年，具体日期分别为：《暮光之城（20周年重逢版）》1月13日、《暮光之城：新月》1月14日、《暮光之城：月食》1月15日，《暮光之城：破晓（上）",
+      "source": "机核",
+      "category": "gaming",
+      "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
+    },
+    {
+      "title": "人本·共生！2026酒店评论人才发展大会圆满落幕",
+      "url": "https://www.pinchain.com/article/354251",
+      "publishedAt": "2026-12-18T08:19:55.000Z",
+      "summary": "12月17日，2026酒店评论人才发展大会在中瑞酒店管理学院举行，学院官方视频号开启了同步直播。继往届于行业深处激起回响之后，这场关于“人”的深度探讨，再度成为中国酒店业年末最受瞩目的思想现场。",
       "source": "品橙旅游",
       "category": "travel",
       "id": "aHR0cHM6Ly93d3cucGluY2hh"
     },
     {
-      "title": "美团发布2027年元旦出游趋势:“转场式跨年”成流行",
-      "url": "https://www.pinchain.com/article/354213",
-      "publishedAt": "2026-12-17T13:31:59.000Z",
-      "summary": "美团数据显示，12月1日至17日，平台“跨年”搜索量同比增长20%，“跨年好去处”搜索量同比增长230%。",
+      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+      "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+      "publishedAt": "2026-12-18T08:08:34.000Z",
+      "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "source": "少数派",
+      "category": "ai",
+      "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
+    },
+    {
+      "title": "UGA 2026 游戏大赏线上投票正式开启！投票即抽PS5等近千份好礼",
+      "url": "https://www.gcores.com/articles/223705",
+      "publishedAt": "2026-12-18T07:34:37.000Z",
+      "summary": "由多家中国游戏媒体联合主办、面向中国玩家的游戏大奖——UGA游戏大赏2026（Ultra Game Awards 2026），线上投票今日正式开启。 一、三大赛道 21 个奖项，年度归属由玩家定夺 本届 UGA 2026 线上投票共设立 21 个奖项，覆盖年度游戏赛道、独立游戏赛",
+      "source": "机核",
+      "category": "gaming",
+      "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
+    },
+    {
+      "title": "《零秒：时光的归途》全新终局模式“ZERO次元”正式上线",
+      "url": "https://www.gcores.com/articles/223700",
+      "publishedAt": "2026-12-18T07:00:00.000Z",
+      "summary": "Flyway Games今日宣布，旗下时间操控动作Roguelike游戏《零秒：时光的归途》推出全新免费更新，新增终局模式“ZERO次元”。在该模式中，玩家将从零开始重新打造装备配置，深入不断动荡的时间线展开探索，并在30分钟倒计时结束前完成挑战。游戏现已登陆PC（Steam）平",
+      "source": "机核",
+      "category": "gaming",
+      "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
+    },
+    {
+      "title": "同程旅行联合多地机场上线目的地权益卡",
+      "url": "https://www.pinchain.com/article/354250",
+      "publishedAt": "2026-12-18T06:58:52.000Z",
+      "summary": "12月18日，同程旅行宣布航旅融合项目“目的地权益卡”已全面落地，首批上线的目的地覆盖了哈尔滨、张家界、温州、银川、大理、成都、泉州、青岛、武汉、海口十大热门旅游城市。",
       "source": "品橙旅游",
       "category": "travel",
       "id": "aHR0cHM6Ly93d3cucGluY2hh"
     },
     {
-      "title": "皇家加勒比游轮加码布局亚洲,受益的不仅是新马泰",
-      "url": "https://www.pinchain.com/article/354204",
-      "publishedAt": "2026-12-17T13:17:23.000Z",
-      "summary": "近日，皇家加勒比宣布“海洋光谱号”、“海洋量子号”、“海洋领航者号”与“海洋航行者号”将在上海、香港、新加坡、东京四大母港间穿梭往来，同时也在客源和航线上形成互补，中国游客最熟悉的“新马泰”由于游轮的串联，又产生了新的玩法。",
+      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "url": "https://sspai.com/post/119798",
+      "publishedAt": "2026-12-18T06:53:18.000Z",
+      "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。 查看全文",
+      "source": "少数派",
+      "category": "ai",
+      "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
+    },
+    {
+      "title": "高舜礼：烟台苹果主题街区的“现实意蕴”",
+      "url": "https://www.pinchain.com/article/354238",
+      "publishedAt": "2026-12-18T06:42:07.000Z",
+      "summary": "烟台苹果主题特色街区，依托当地传统名优土特产，立足于刺激消费、扩大内需，采取不同于外地城市打造“网红”的手法，在激发城乡互动、农旅融合上发力，也客观地推动了旅游业态焕新和转型发展。",
       "source": "品橙旅游",
       "category": "travel",
       "id": "aHR0cHM6Ly93d3cucGluY2hh"
+    },
+    {
+      "title": "哈尔滨冰雪大世界开园 各国“艾莎公主”打卡",
+      "url": "https://www.pinchain.com/article/354242",
+      "publishedAt": "2026-12-18T06:36:45.000Z",
+      "summary": "第二十八届哈尔滨冰雪大世界于16日开园迎客，以冰雪复刻众多中外地标建筑。该景区联合迪士尼打造的“冰雪奇缘”主题区域首次亮相，迎来各国的“艾莎公主”前来打卡留念。",
+      "source": "品橙旅游",
+      "category": "travel",
+      "id": "aHR0cHM6Ly93d3cucGluY2hh"
+    },
+    {
+      "title": "意大利威尼斯提高游客住宿税 最高涨幅达90％",
+      "url": "https://www.pinchain.com/article/354241",
+      "publishedAt": "2026-12-18T06:35:02.000Z",
+      "summary": "当地时间12月15日，意大利威尼斯市议会批准修改住宿税征收规定，将高端住宿设施的住宿税上限由每人每晚5欧元提高至9.5欧元，涨幅达90％。",
+      "source": "品橙旅游",
+      "category": "travel",
+      "id": "aHR0cHM6Ly93d3cucGluY2hh"
+    },
+    {
+      "title": "一餐一味承载文脉 美食旅游锚定产业“新坐标”",
+      "url": "https://www.pinchain.com/article/354240",
+      "publishedAt": "2026-12-18T06:33:20.000Z",
+      "summary": "近日，美食中国——第四届美食旅游发展大会在湖南永州举行。",
+      "source": "品橙旅游",
+      "category": "travel",
+      "id": "aHR0cHM6Ly93d3cucGluY2hh"
+    },
+    {
+      "title": "来华游持续升温 外籍游客如何办理电话卡？",
+      "url": "https://www.pinchain.com/article/354239",
+      "publishedAt": "2026-12-18T06:31:17.000Z",
+      "summary": "工业和信息化部积极对接国家移民管理部门，合力推进信息核验能力对接，首度实现护照等证件信息“线上核验”。办卡成效落在时间上：外籍人员电话卡人均办卡时长压缩近70％，从“能办”到“好办、易办、快办”。",
+      "source": "品橙旅游",
+      "category": "travel",
+      "id": "aHR0cHM6Ly93d3cucGluY2hh"
+    },
+    {
+      "title": "2027年北京市公园游览年票12月15日起发售",
+      "url": "https://www.pinchain.com/article/354232",
+      "publishedAt": "2026-12-18T06:26:30.000Z",
+      "summary": "12月14日，记者从北京市公园管理中心获悉，2027年北京市公园游览年票将于2026年12月15日起发售，游客可通过线下及线上渠道购票。",
+      "source": "品橙旅游",
+      "category": "travel",
+      "id": "aHR0cHM6Ly93d3cucGluY2hh"
+    },
+    {
+      "title": "充电宝乘机标准拟升级 应兼顾安全与民生衔接",
+      "url": "https://www.pinchain.com/article/354233",
+      "publishedAt": "2026-12-18T06:16:08.000Z",
+      "summary": "日前，中国民用航空局发布《旅客携带充电宝乘机的规定（征求意见稿）》，公开征求意见。文件提出，境内购买的充电宝登机，除持有3C强制性产品认证，还需要符合新版《移动电源安全技术规范》。",
+      "source": "品橙旅游",
+      "category": "travel",
+      "id": "aHR0cHM6Ly93d3cucGluY2hh"
+    },
+    {
+      "title": "前11个月旅游类、信息类服务零售额增长超10%",
+      "url": "https://www.pinchain.com/article/354234",
+      "publishedAt": "2026-12-18T06:14:20.000Z",
+      "summary": "12月15日，国务院新闻办公室举行新闻发布会，介绍今年11月份国民经济运行情况。会上介绍，在服务消费领域，旅游出行、文体休闲等服务消费比较活跃。从前11个月情况看，旅游类、信息类服务零售额增长超过10％。",
+      "source": "品橙旅游",
+      "category": "travel",
+      "id": "aHR0cHM6Ly93d3cucGluY2hh"
+    },
+    {
+      "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
+      "url": "https://www.bilibili.com/video/BV1SEUhz3ERy",
+      "publishedAt": "2026-12-18T04:07:00.000Z",
+      "summary": "UP：BuriedAlien · 467840 播放",
+      "source": "B站·热门",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
+    },
+    {
+      "title": "以色列新总理何许人也",
+      "url": "https://www.bilibili.com/video/BV1bjUhzkEJ9",
+      "publishedAt": "2026-12-18T03:50:00.000Z",
+      "summary": "UP：燕三嘤嘤嘤 · 621421 播放",
+      "source": "B站·热门",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
+    },
+    {
+      "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+      "url": "https://sspai.com/post/120946",
+      "publishedAt": "2026-12-18T02:48:49.000Z",
+      "summary": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ... 查看全文",
+      "source": "少数派",
+      "category": "ai",
+      "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
+    },
+    {
+      "title": "《人间异想计划》序章：缝补的爱与未达之愿 | 首测招募开启",
+      "url": "https://www.bilibili.com/video/BV1eUCRzgESX",
+      "publishedAt": "2026-12-18T02:00:00.000Z",
+      "summary": "UP：人间异想计划 · 1696535 播放",
+      "source": "B站·热门",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
+    },
+    {
+      "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+      "url": "https://sspai.com/post/120954",
+      "publishedAt": "2026-12-18T00:47:22.000Z",
+      "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。 查看全文",
+      "source": "少数派",
+      "category": "ai",
+      "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
+    },
+    {
+      "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
+      "url": "https://www.bilibili.com/video/BV1oxmZz4EPL",
+      "publishedAt": "2026-12-17T15:10:23.000Z",
+      "summary": "UP：时命AIGC · 620704 播放",
+      "source": "B站·热门",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
     },
     {
       "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
@@ -471,15 +634,6 @@
       "id": "aHR0cHM6Ly93d3cucWJpdGFp"
     },
     {
-      "title": "Turbo档六边形战士？一加 Turbo 7 Pro凭什么敢这么说",
-      "url": "https://www.bilibili.com/video/BV1kSmdzAEGv",
-      "publishedAt": "2026-12-17T11:50:00.000Z",
-      "summary": "UP：蓝朋友TV · 111266 播放",
-      "source": "B站·热门",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
       "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
       "url": "https://www.qbitai.com/2026/12/517821.html",
       "publishedAt": "2026-12-17T11:48:44.000Z",
@@ -487,24 +641,6 @@
       "source": "量子位",
       "category": "ai",
       "id": "aHR0cHM6Ly93d3cucWJpdGFp"
-    },
-    {
-      "title": "绚烂绘卷和风动作RPG《胧村正怪奇谭》“妖猫·白蛇”实机演示正式公布",
-      "url": "https://www.gcores.com/articles/223651",
-      "publishedAt": "2026-12-17T11:33:13.000Z",
-      "summary": "Marvelous Inc. 今日宣布，预计将于 2027 年 2 月 4 日（周四）在 Nintendo Switch™2 / Nintendo Switch / PlayStation 5 / Steam 平台正式发售的绚烂绘卷和风动作 RPG《胧村正怪奇谭》，于今日正式公开",
-      "source": "机核",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
-    },
-    {
-      "title": "为什么我总舍不得删除这些游戏？【视频播客音频版】",
-      "url": "https://www.gcores.com/radios/223649",
-      "publishedAt": "2026-12-17T11:06:39.000Z",
-      "summary": "欢迎回到“核电波”！今天我们想分享一些藏在硬盘里舍不得删的游戏。 本期为机核视频播客节目音频版 ，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【 核电波 】 本期主播：Nadya / 西蒙 / Ryoma ]]>",
-      "source": "机核",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuZ2NvcmVz"
     },
     {
       "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
@@ -528,7 +664,7 @@
       "title": "代驾迎来最憋屈的一集",
       "url": "https://www.bilibili.com/video/BV1fzmozfEYt",
       "publishedAt": "2026-12-17T10:00:00.000Z",
-      "summary": "UP：粤知一二 · 397771 播放",
+      "summary": "UP：粤知一二 · 1057046 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
@@ -552,15 +688,6 @@
       "id": "aHR0cHM6Ly93d3cucWJpdGFp"
     },
     {
-      "title": "全剧透锐评烂片：复仇者联盟",
-      "url": "https://www.bilibili.com/video/BV1QgmozUE4N",
-      "publishedAt": "2026-12-17T09:26:29.000Z",
-      "summary": "UP：玉玉__ · 370686 播放",
-      "source": "B站·热门",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
       "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
       "url": "https://sspai.com/post/99910",
       "publishedAt": "2026-12-17T09:18:05.000Z",
@@ -568,6 +695,15 @@
       "source": "少数派",
       "category": "ai",
       "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
+    },
+    {
+      "title": "伪人能不能上电梯得看我心情",
+      "url": "https://www.bilibili.com/video/BV1dEm9z1EPZ",
+      "publishedAt": "2026-12-17T09:00:00.000Z",
+      "summary": "UP：拧不动啊真拧不动 · 1730868 播放",
+      "source": "B站·热门",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
     },
     {
       "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
@@ -579,22 +715,13 @@
       "id": "aHR0cHM6Ly93d3cucWJpdGFp"
     },
     {
-      "title": "【 新 宿 决 战 】前传 秤金次 VS 鹿紫云一【年度动画巡礼】",
-      "url": "https://www.bilibili.com/video/BV1QRmozUEpF",
-      "publishedAt": "2026-12-17T07:29:43.000Z",
-      "summary": "UP：-桥海鱼- · 376131 播放",
+      "title": "《我家闹人了》",
+      "url": "https://www.bilibili.com/video/BV1XAmRz1EQy",
+      "publishedAt": "2026-12-17T06:22:34.000Z",
+      "summary": "UP：Flicker2045 · 1349433 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "佘山：一个旅游度假区的串联难题",
-      "url": "https://www.pinchain.com/article/354197",
-      "publishedAt": "2026-12-17T07:10:37.000Z",
-      "summary": "深坑是佘山的流量顶点，却长期是一座“流量孤岛”。度假区最大的考题，从来不是打造单点爆款，而是系统性串联。",
-      "source": "品橙旅游",
-      "category": "travel",
-      "id": "aHR0cHM6Ly93d3cucGluY2hh"
     },
     {
       "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
@@ -606,15 +733,6 @@
       "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
     },
     {
-      "title": "去哪儿：元旦30岁以下旅客出游订单占比超七成",
-      "url": "https://www.pinchain.com/article/354191",
-      "publishedAt": "2026-12-17T06:12:34.000Z",
-      "summary": "去哪儿旅行大数据显示，平台上“元旦”“跨年”相关搜索量周环比增超3倍。",
-      "source": "品橙旅游",
-      "category": "travel",
-      "id": "aHR0cHM6Ly93d3cucGluY2hh"
-    },
-    {
       "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
       "url": "https://www.qbitai.com/2026/12/517693.html",
       "publishedAt": "2026-12-17T06:04:03.000Z",
@@ -622,15 +740,6 @@
       "source": "量子位",
       "category": "ai",
       "id": "aHR0cHM6Ly93d3cucWJpdGFp"
-    },
-    {
-      "title": "途家：元旦民宿预订“00后”占六成",
-      "url": "https://www.pinchain.com/article/354189",
-      "publishedAt": "2026-12-17T06:03:17.000Z",
-      "summary": "途家民宿数据显示，截至12月中旬，12月31日跨年夜的民宿订单量占元旦假期订单总量的六成以上。“00后”成为跨年消费主力，他们在元旦假期的民宿订单占比超过六成。",
-      "source": "品橙旅游",
-      "category": "travel",
-      "id": "aHR0cHM6Ly93d3cucGluY2hh"
     },
     {
       "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
@@ -649,6 +758,15 @@
       "source": "少数派",
       "category": "ai",
       "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
+    },
+    {
+      "title": "下雪天宅家的快乐，是巧克力草莓蛋糕给的，懒人快乐“解药”",
+      "url": "https://www.bilibili.com/video/BV1oEmdzWEJS",
+      "publishedAt": "2026-12-17T04:00:00.000Z",
+      "summary": "UP：留意炫饭吖 · 929665 播放",
+      "source": "B站·热门",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
     },
     {
       "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
@@ -672,73 +790,19 @@
       "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
       "url": "https://www.bilibili.com/video/BV1WEmXzoEGc",
       "publishedAt": "2026-12-17T03:10:00.000Z",
-      "summary": "UP：Crazy-face · 498408 播放",
+      "summary": "UP：Crazy-face · 1789461 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
     },
     {
-      "title": "【纪录片】人生一串 第四季 07 八仙串店",
-      "url": "https://www.bilibili.com/video/BV1L8U3zAE4d",
-      "publishedAt": "2026-12-17T03:00:02.000Z",
-      "summary": "UP：哔哩哔哩纪录片 · 686535 播放",
-      "source": "B站·热门",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "【独家】《第一序列 第二季》第1集 滴水之恩【12月国创】",
-      "url": "https://www.bilibili.com/video/BV1SZCRzPEk5",
+      "title": "【独家】《第一序列 第二季》第2集 齐天大圣【12月国创】",
+      "url": "https://www.bilibili.com/video/BV1xNCdzbEz8",
       "publishedAt": "2026-12-17T03:00:01.000Z",
-      "summary": "UP：哔哩哔哩国创 · 2570443 播放",
+      "summary": "UP：哔哩哔哩国创 · 998551 播放",
       "source": "B站·热门",
       "category": "video",
       "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "《洛克王国：世界》S6赛季「共绘祈愿」PV首曝，12月31日一起梦回童年！",
-      "url": "https://www.bilibili.com/video/BV1mxmSzsEW2",
-      "publishedAt": "2026-12-17T02:00:00.000Z",
-      "summary": "UP：洛克王国世界 · 1178880 播放",
-      "source": "B站·热门",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "⚡对 对 子 战 神 2026⚡",
-      "url": "https://www.bilibili.com/video/BV1K8mSzXEfy",
-      "publishedAt": "2026-12-17T02:00:00.000Z",
-      "summary": "UP：洛温阿特金森 · 637709 播放",
-      "source": "B站·热门",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "同程旅行启动“暴雪守护计划”",
-      "url": "https://www.pinchain.com/article/354180",
-      "publishedAt": "2026-12-17T01:58:01.000Z",
-      "summary": "12月16日，同程旅行再次升级“暴雪守护计划”，面向滞留旅客、候车不便人员、户外劳动者开启应急保障，并升级配套服务，新增行李免费寄存、暴雪专属连住优惠。",
-      "source": "品橙旅游",
-      "category": "travel",
-      "id": "aHR0cHM6Ly93d3cucGluY2hh"
-    },
-    {
-      "title": "途牛2026年三季度财报：净收入保持同比增长",
-      "url": "https://www.pinchain.com/article/354181",
-      "publishedAt": "2026-12-17T01:54:36.000Z",
-      "summary": "12月16日，途牛旅游网(NASDAQ：TOUR)公布了截至2026年9月30日未经审计的第三季度业绩报告。财报数据显示，2026年第三季度，途牛继续保持净收入同比增长，连续第七个季度实现单季盈利。",
-      "source": "品橙旅游",
-      "category": "travel",
-      "id": "aHR0cHM6Ly93d3cucGluY2hh"
-    },
-    {
-      "title": "美团会员可在多家雪场享“快速入园”",
-      "url": "https://www.pinchain.com/article/354182",
-      "publishedAt": "2026-12-17T01:52:15.000Z",
-      "summary": "美团数据显示，截至12月14日，12月以来平台上“滑雪场”的相关评论量同比上涨159%，“滑雪服租赁”搜索热度同比上涨126%。北京、张家口、乌鲁木齐、哈尔滨和长春等地的用户搜索“滑雪”的热情最高。",
-      "source": "品橙旅游",
-      "category": "travel",
-      "id": "aHR0cHM6Ly93d3cucGluY2hh"
     },
     {
       "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
@@ -750,33 +814,6 @@
       "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
     },
     {
-      "title": "当老婆买了件天湖蓝丝袜…",
-      "url": "https://www.bilibili.com/video/BV118mSzQEDi",
-      "publishedAt": "2026-12-16T15:34:14.000Z",
-      "summary": "UP：糙米宇航员 · 957456 播放",
-      "source": "B站·热门",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "蜈 ！蚣 ！船 ！！！",
-      "url": "https://www.bilibili.com/video/BV1DAmDzFEtQ",
-      "publishedAt": "2026-12-16T13:57:30.000Z",
-      "summary": "UP：江肥肠 · 1253589 播放",
-      "source": "B站·热门",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "假如每天你的灵能都+1%你能在战锤40K的世界中走多远？第2集",
-      "url": "https://www.bilibili.com/video/BV1PDmUzJEYN",
-      "publishedAt": "2026-12-16T08:27:38.000Z",
-      "summary": "UP：神奇老棉 · 804256 播放",
-      "source": "B站·热门",
-      "category": "video",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
       "title": "有关后量子加密，你值得了解的这些事",
       "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
       "publishedAt": "2026-12-16T07:23:01.000Z",
@@ -786,49 +823,13 @@
       "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
     },
     {
-      "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
-      "url": "https://sspai.com/post/94969",
-      "publishedAt": "2026-12-16T06:47:30.000Z",
-      "summary": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。 查看全文",
-      "source": "少数派",
-      "category": "ai",
-      "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
-    },
-    {
-      "title": "曼谷航空在深圳举办「乘曼航 享苏梅」快闪活动",
-      "url": "https://www.pinchain.com/article/354177",
-      "publishedAt": "2026-12-16T06:31:52.000Z",
-      "summary": "曼谷航空股份有限公司携手泰国国家旅游局（TAT）广州办事处，于2026年12月12日至13日在深圳星河COCO Park（福田店）一期星空北广场举办「乘曼航 享苏梅」（FLY BANGKOK AIRWAYS: JOURNEY TO SAMUI）品牌快闪活动。",
-      "source": "品橙旅游",
-      "category": "travel",
-      "id": "aHR0cHM6Ly93d3cucGluY2hh"
-    },
-    {
-      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-      "url": "https://sspai.com/post/118379",
-      "publishedAt": "2026-12-16T03:08:23.000Z",
-      "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。 查看全文",
-      "source": "少数派",
-      "category": "ai",
-      "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
-    },
-    {
-      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
-      "url": "https://sspai.com/post/120800",
-      "publishedAt": "2026-12-16T01:30:35.000Z",
-      "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。 查看全文",
-      "source": "少数派",
-      "category": "ai",
-      "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
-    },
-    {
-      "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
-      "url": "https://sspai.com/post/120727",
-      "publishedAt": "2026-12-15T09:03:00.000Z",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
-      "source": "少数派",
-      "category": "ai",
-      "id": "aHR0cHM6Ly9zc3BhaS5jb20v"
+      "title": "《五条悟の小曲》《新宿决战の小曲》认真的雪DJ",
+      "url": "https://www.bilibili.com/video/BV1q4U3zPEfL",
+      "publishedAt": "2026-12-16T02:58:57.000Z",
+      "summary": "UP：XFinds寻宝 · 2532515 播放",
+      "source": "B站·热门",
+      "category": "video",
+      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
     },
     {
       "title": "学习卡丨“人不负青山，青山定不负人”",
@@ -919,114 +920,6 @@
       "source": "人民网·时政",
       "category": "news",
       "id": "aHR0cDovL3BvbGl0aWNzLnBl"
-    },
-    {
-      "title": "海龟汤（2）",
-      "url": "https://www.bilibili.com/video/BV1H5Z4YhEsn",
-      "publishedAt": "2025-04-02T04:00:00.000Z",
-      "summary": "UP：高斯Goh · 11784946 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "射手，我们该算算旧账了！",
-      "url": "https://www.bilibili.com/video/BV17tZhYMEDq",
-      "publishedAt": "2025-04-01T10:43:26.000Z",
-      "summary": "UP：尴尬的铁根er · 5167766 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "《鸣潮》0.1版本PV | 缩拉里斯",
-      "url": "https://www.bilibili.com/video/BV1JcZtYFEDq",
-      "publishedAt": "2025-04-01T03:07:13.000Z",
-      "summary": "UP：鸣潮 · 3621188 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "《绝区零》星徽骑士EP丨拂晓之空 闪耀之誓",
-      "url": "https://www.bilibili.com/video/BV1HTZpYSExJ",
-      "publishedAt": "2025-04-01T02:00:00.000Z",
-      "summary": "UP：绝区零 · 2308445 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "《ARK no NIGHTS》即将上映",
-      "url": "https://www.bilibili.com/video/BV1NLZHYxEdH",
-      "publishedAt": "2025-04-01T02:00:00.000Z",
-      "summary": "UP：明日方舟 · 2249556 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "4月1日版本更新速览丨新干员新武器即将加入！",
-      "url": "https://www.bilibili.com/video/BV1bRZWYiEmb",
-      "publishedAt": "2025-04-01T02:00:00.000Z",
-      "summary": "UP：三角洲行动 · 3345196 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "发个旧视频证明还在永久免费",
-      "url": "https://www.bilibili.com/video/BV19AZWY3EHr",
-      "publishedAt": "2025-03-31T19:07:11.000Z",
-      "summary": "UP：慕讯公益 · 1667877 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "“我花了5年一个人做的独立像素游戏4月17日就要上线啦！”",
-      "url": "https://www.bilibili.com/video/BV1eqZJYaESc",
-      "publishedAt": "2025-03-31T11:17:26.000Z",
-      "summary": "UP：换影循迹官方 · 3411364 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "《王 牌 空 姐》",
-      "url": "https://www.bilibili.com/video/BV1GEZEYdEwn",
-      "publishedAt": "2025-03-31T10:00:00.000Z",
-      "summary": "UP：老番茄 · 4255787 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "《崩坏：星穹铁道》动画短片：「那安息的长夜」",
-      "url": "https://www.bilibili.com/video/BV16io9YTEqH",
-      "publishedAt": "2025-03-31T04:00:00.000Z",
-      "summary": "UP：崩坏星穹铁道 · 6881475 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "最感动结局《说谎公主与盲眼王子》",
-      "url": "https://www.bilibili.com/video/BV1qKZzYsECv",
-      "publishedAt": "2025-03-30T11:42:49.000Z",
-      "summary": "UP：谢谢我很喜欢丨 · 7090441 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
-    },
-    {
-      "title": "我的世界克苏鲁全集：一口气看完",
-      "url": "https://www.bilibili.com/video/BV1GyZYYNErW",
-      "publishedAt": "2025-03-29T23:05:15.000Z",
-      "summary": "UP：这名玩家 · 25896455 播放",
-      "source": "B站·游戏区排行",
-      "category": "gaming",
-      "id": "aHR0cHM6Ly93d3cuYmlsaWJp"
     },
     {
       "title": "业界：激发国内自驾游市场活力",
